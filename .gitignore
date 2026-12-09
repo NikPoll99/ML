@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+profile_report_Mushroom.html
+
+# Addestramento e modelli generati
+*.joblib
+*.pkl
+*.pickle
+
+# Relazione e sorgenti LaTeX con dati identificativi degli autori
+/relazione mldm/

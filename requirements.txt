@@ -1,0 +1,12 @@
+joblib
+jupyter
+matplotlib
+numpy
+optuna
+optuna-integration
+pandas
+scikit-learn
+seaborn
+ucimlrepo
+xgboost
+ydata-profiling
