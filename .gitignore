@@ -17,5 +17,6 @@ profile_report_Mushroom.html
 *.pkl
 *.pickle
 
-# Relazione e sorgenti LaTeX con dati identificativi degli autori
-/relazione mldm/
+# Sorgenti e file intermedi della relazione
+/relazione mldm/*
+!/relazione mldm/main.pdf

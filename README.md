@@ -19,9 +19,9 @@ valuta le pipeline sul dataset.
 - `MLDM_complete_proj.ipynb` — notebook Python con analisi, esperimenti e
   risultati.
 - `requirements.txt` — dipendenze per eseguire il notebook in locale.
+- [Relazione completa (PDF)](relazione%20mldm/main.pdf).
 
-La relazione PDF e i sorgenti LaTeX non sono inclusi nella versione pubblica
-perché contengono dati identificativi degli autori.
+I sorgenti LaTeX della relazione non sono inclusi.
 
 ## Installazione ed esecuzione
 
